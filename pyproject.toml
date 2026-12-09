@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupar-research"
+version = "0.1.0"
+description = "Paper-aligned reference implementation of DUPAR conversational retrieval"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+
+[project.optional-dependencies]
+training = [
+  "torch>=2.1,<3",
+  "librosa>=0.10,<2",
+  "soundfile>=0.12,<1",
+  "safetensors>=0.4,<1",
+]
+
+text = ["sentence-transformers>=3,<6"]
+models = ["torch>=2.1,<3", "librosa>=0.10,<2", "soundfile>=0.12,<1", "safetensors>=0.4,<1", "sentence-transformers>=3,<6"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

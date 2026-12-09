@@ -1,0 +1,8 @@
+{
+  "retrieval_depth": 3,
+  "fast_confidence_threshold": 0.75,
+  "full_index_max_squared_l2": 0.8,
+  "evidence_cache_capacity": 50,
+  "transcript_retrieval_timeout_seconds": 12.0,
+  "max_history_turns": 10
+}

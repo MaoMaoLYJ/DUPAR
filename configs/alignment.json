@@ -1,0 +1,12 @@
+{
+  "sample_rate": 16000,
+  "mel_bins": 128,
+  "frozen_layer_count": 24,
+  "fully_tuned_layer_count": 8,
+  "lora_rank": 64,
+  "lora_alpha": 128,
+  "embedding_dimension": 1024,
+  "temperature": 0.05,
+  "vague_query_weight": 2.0,
+  "per_device_batch_size": 48
+}

@@ -1,0 +1,10 @@
+{
+  "d_model": 1280,
+  "encoder_layers": 32,
+  "encoder_attention_heads": 20,
+  "encoder_ffn_dim": 5120,
+  "num_mel_bins": 128,
+  "output_dim": 2048,
+  "downsample_hidden_size": 480,
+  "max_source_positions": 1500
+}
